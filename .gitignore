@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# DB files
+*.db
+*.db-shm
+*.db-wal
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker
+*.log
